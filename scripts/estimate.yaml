@@ -1,0 +1,13 @@
+# estimate.yaml
+feature: claims note triage
+owner: claims
+items_per_day: 2000
+input_tokens: 700
+output_tokens: 30
+model: small
+reprocess: only_new_or_changed
+always_on: none
+monthly_estimate_usd: 180
+hard_limit_usd: 400
+when_limit_hit: queue and alert claims-oncall
+review_date: 2027-03-01

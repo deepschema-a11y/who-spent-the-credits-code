@@ -1,0 +1,19 @@
+# ai_cost_policy.yaml
+tags_required: [team, product, environment]
+new_continuous_service:
+  needs: [owner, budget, end_date]
+approval_above_usd:
+  one_off_run: 500
+  monthly_workload: 2000
+defaults:
+  warehouse: xsmall
+  dev_data: sampled
+  model: small
+at_limit:
+  development: block
+  production: alert_and_degrade
+exceptions:
+  answer_within: 1 working day
+  expire_after: 90 days
+review: monthly
+owner: data-platform-lead

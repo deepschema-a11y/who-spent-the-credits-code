@@ -1,0 +1,7 @@
+# daily_job.yaml
+job: finops-daily
+schedule: "06:30 UTC"
+steps: [load_snowflake, load_databricks, daily_checks, report]
+notify: data-platform@example.com
+max_runtime_minutes: 20
+monthly_budget_usd: 60

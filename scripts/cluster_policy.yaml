@@ -1,0 +1,14 @@
+# cluster_policy.yaml
+node_type_id:
+  type: allowlist
+  values: [small_general, medium_general]
+autotermination_minutes:
+  type: range
+  minValue: 10
+  maxValue: 60
+custom_tags.team:
+  type: unlimited
+  isOptional: false
+autoscale.max_workers:
+  type: range
+  maxValue: 6

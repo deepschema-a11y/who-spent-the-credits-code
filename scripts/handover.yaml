@@ -1,0 +1,12 @@
+# handover.yaml
+daily_table: finops.cost.daily_cost
+loaded_by: finops-daily job, 06:30 UTC
+readers: [finops_reader]
+alerts:
+  - {name: ai_spike, owner: data-platform, last_tested: 2027-05-10}
+  - {name: stale_data, owner: data-platform, last_tested: 2027-05-10}
+manual_steps:
+  - export external provider invoice
+  - update price list when contract changes
+open_exceptions: finops.cost.exceptions
+next_review: 2027-07-06

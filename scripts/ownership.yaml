@@ -1,0 +1,15 @@
+# ownership.yaml
+services:
+  claims-triage:
+    owner: claims
+    monthly_budget_usd: 1200
+    on_call: claims-oncall
+    may_raise_limit: head-of-claims
+  notes-search:
+    owner: platform
+    monthly_budget_usd: 600
+    on_call: platform-oncall
+    may_raise_limit: meera
+shared_split:
+  method: by_ai_spend
+  reviewed: quarterly
